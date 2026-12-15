@@ -176,6 +176,20 @@ check, can't be published at all. If a source's `metadata.json` has been
 deleted, its `allowlist` and `own` clips can't be published either, since
 there's nothing left to back the label (the source video itself can go).
 
+### Studio (preview shell)
+
+`studio/` is the new look for the app: Home, the Editor and the caption
+template picker, all clickable. It runs on fake data only and doesn't talk
+to the pipeline yet; export and post buttons do nothing real.
+
+```bash
+cd studio
+npm install
+npm run dev
+```
+
+Then open http://localhost:5180.
+
 ## How I build it with Claude Code
 
 `CLAUDE.md` holds the project's ground rules for Claude Code. It

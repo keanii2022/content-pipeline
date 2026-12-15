@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: #e5e7eb;
+  background-color: #05070f;
+  background-image:
+    radial-gradient(60% 50% at 0% 100%, rgba(59, 130, 246, 0.22), transparent 70%),
+    radial-gradient(55% 45% at 100% 0%, rgba(124, 58, 237, 0.2), transparent 70%),
+    radial-gradient(40% 40% at 100% 100%, rgba(139, 92, 246, 0.16), transparent 70%),
+    radial-gradient(35% 35% at 0% 0%, rgba(37, 99, 235, 0.12), transparent 70%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+input[type='range'].range-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+
+input[type='range'].range-thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  pointer-events: auto;
+  width: 14px;
+  height: 22px;
+  border-radius: 4px;
+  background: #c4b5fd;
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.8);
+  cursor: grab;
+}
+
+input[type='range'].range-thumb::-moz-range-thumb {
+  pointer-events: auto;
+  width: 14px;
+  height: 22px;
+  border: 0;
+  border-radius: 4px;
+  background: #c4b5fd;
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.8);
+  cursor: grab;
+}
